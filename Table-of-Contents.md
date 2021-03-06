@@ -1,5 +1,3 @@
-# Welcome to the lighthouse wiki!
-
 ## Week 1
 * bash
 * python
