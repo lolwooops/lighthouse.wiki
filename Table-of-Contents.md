@@ -57,8 +57,8 @@
 ## Week 8
 * keras
 * deep learning
-* * MLP
-* * CNN
+  * MLP
+  * CNN
 * NLP -- feature processing/extraction for NLP type data
 * sentiment analysis
 * topic modeling
